@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="twilightSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#081224"/>
+      <stop offset="50%" stop-color="#172A4D"/>
+      <stop offset="85%" stop-color="#2D3856"/>
+      <stop offset="100%" stop-color="#604A44"/>
+    </linearGradient>
+    <linearGradient id="marbleWall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A241E"/>
+      <stop offset="50%" stop-color="#1C1917"/>
+      <stop offset="100%" stop-color="#0F131A"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A67C1E"/>
+      <stop offset="50%" stop-color="#F6DF96"/>
+      <stop offset="100%" stop-color="#B88E26"/>
+    </linearGradient>
+    <linearGradient id="floorMarble" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B2723"/>
+      <stop offset="45%" stop-color="#1E1B18"/>
+      <stop offset="100%" stop-color="#121110"/>
+    </linearGradient>
+    <linearGradient id="sofaCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6EFE3"/>
+      <stop offset="100%" stop-color="#C8BAA6"/>
+    </linearGradient>
+    <radialGradient id="coveGlow" cx="50%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#F8D878" stop-opacity="0.42"/>
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="warmBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+
+  <!-- Panoramic twilight city view through floor-to-ceiling glass -->
+  <rect width="1920" height="1080" fill="url(#twilightSky)"/>
+
+  <!-- Distant metropolitan skyline silhouettes -->
+  <g fill="#0E1C36" opacity="0.88">
+    <rect x="440" y="340" width="90" height="390"/>
+    <rect x="550" y="260" width="110" height="470"/>
+    <rect x="680" y="400" width="85" height="330"/>
+    <rect x="790" y="190" width="120" height="540"/>
+    <polygon points="850,115 910,190 790,190" fill="#132647"/>
+    <rect x="945" y="305" width="98" height="425"/>
+    <rect x="1070" y="220" width="132" height="510"/>
+    <rect x="1230" y="360" width="95" height="370"/>
+    <rect x="1355" y="170" width="115" height="560"/>
+    <rect x="1500" y="290" width="135" height="440"/>
+    <rect x="1660" y="380" width="110" height="350"/>
+  </g>
+  <!-- Glowing skyline city lights -->
+  <g fill="#FDE68A" opacity="0.72">
+    <rect x="572" y="290" width="14" height="6"/><rect x="605" y="290" width="22" height="6"/>
+    <rect x="572" y="320" width="38" height="6"/><rect x="590" y="360" width="26" height="6"/>
+    <rect x="815" y="225" width="24" height="6"/><rect x="855" y="225" width="28" height="6"/>
+    <rect x="815" y="260" width="58" height="6"/><rect x="828" y="300" width="44" height="6"/>
+    <rect x="815" y="340" width="28" height="6"/><rect x="855" y="380" width="34" height="6"/>
+    <rect x="1095" y="250" width="36" height="6"/><rect x="1145" y="250" width="28" height="6"/>
+    <rect x="1095" y="290" width="76" height="6"/><rect x="1115" y="330" width="42" height="6"/>
+    <rect x="1378" y="205" width="32" height="6"/><rect x="1420" y="205" width="24" height="6"/>
+    <rect x="1378" y="245" width="60" height="6"/><rect x="1390" y="285" width="48" height="6"/>
+    <rect x="1522" y="325" width="36" height="6"/><rect x="1572" y="325" width="32" height="6"/>
+  </g>
+  <!-- Warm sunset horizon glow -->
+  <ellipse cx="1180" cy="650" rx="680" ry="120" fill="#F59E0B" opacity="0.22" filter="url(#warmBlur)"/>
+
+  <!-- Floor-to-ceiling Architectural Window Mullions -->
+  <g stroke="#0A0F1A" stroke-width="14">
+    <line x1="650" y1="125" x2="650" y2="755"/>
+    <line x1="1120" y1="125" x2="1120" y2="755"/>
+    <line x1="1580" y1="125" x2="1580" y2="755"/>
+  </g>
+  <g stroke="url(#goldTrim)" stroke-width="2" opacity="0.65">
+    <line x1="657" y1="125" x2="657" y2="755"/>
+    <line x1="1127" y1="125" x2="1127" y2="755"/>
+    <line x1="1587" y1="125" x2="1587" y2="755"/>
+  </g>
+
+  <!-- Penthouse Ceiling & Cove Lighting -->
+  <polygon points="0,0 1920,0 1920,135 0,135" fill="#141312"/>
+  <rect x="340" y="120" width="1420" height="12" fill="url(#goldTrim)"/>
+  <ellipse cx="1140" cy="140" rx="680" ry="220" fill="url(#coveGlow)"/>
+
+  <!-- Designer Champagne-Gold Ring Chandelier -->
+  <g transform="translate(1150, 235)">
+    <line x1="-110" y1="-100" x2="-110" y2="-8" stroke="#D4AF37" stroke-width="2" opacity="0.6"/>
+    <line x1="110" y1="-100" x2="110" y2="-8" stroke="#D4AF37" stroke-width="2" opacity="0.6"/>
+    <ellipse cx="0" cy="0" rx="220" ry="38" fill="none" stroke="url(#goldTrim)" stroke-width="9"/>
+    <ellipse cx="0" cy="6" rx="215" ry="34" fill="none" stroke="#FEF08A" stroke-width="3" opacity="0.85"/>
+    <ellipse cx="0" cy="48" rx="145" ry="25" fill="none" stroke="url(#goldTrim)" stroke-width="7"/>
+    <ellipse cx="0" cy="52" rx="140" ry="22" fill="none" stroke="#FEF08A" stroke-width="2.5" opacity="0.8"/>
+  </g>
+
+  <!-- Left Marble Feature Wall -->
+  <polygon points="0,0 440,135 440,755 0,940" fill="url(#marbleWall)"/>
+  <line x1="436" y1="135" x2="436" y2="755" stroke="url(#goldTrim)" stroke-width="5"/>
+  <!-- Architectural marble veins -->
+  <path d="M40 240 Q180 310 390 270" stroke="#D4AF37" stroke-opacity="0.16" stroke-width="3" fill="none"/>
+  <path d="M70 520 Q230 480 410 560" stroke="#F8FAFC" stroke-opacity="0.09" stroke-width="2" fill="none"/>
+
+  <!-- Polished Penthouse Floor -->
+  <polygon points="440,755 1920,755 1920,1080 0,1080 0,940" fill="url(#floorMarble)"/>
+  <!-- Floor reflection glow -->
+  <ellipse cx="1180" cy="880" rx="540" ry="90" fill="#FDE68A" opacity="0.11" filter="url(#warmBlur)"/>
+
+  <!-- Plush Designer Rug -->
+  <polygon points="620,835 1680,835 1820,1055 460,1055" fill="#2A2622" stroke="#D4AF37" stroke-opacity="0.3" stroke-width="2"/>
+
+  <!-- Bespoke Minimalist Ivory L-Sofa -->
+  <g transform="translate(650, 625)">
+    <!-- Backrest -->
+    <rect x="40" y="30" width="760" height="115" rx="28" fill="#DDD2C2"/>
+    <!-- Left armrest -->
+    <rect x="10" y="65" width="72" height="145" rx="22" fill="#E9DFD1"/>
+    <!-- Right chaise / armrest -->
+    <rect x="758" y="65" width="72" height="145" rx="22" fill="#E9DFD1"/>
+    <!-- Plush Seat Cushions -->
+    <rect x="74" y="110" width="224" height="86" rx="18" fill="url(#sofaCream)"/>
+    <rect x="306" y="110" width="224" height="86" rx="18" fill="url(#sofaCream)"/>
+    <rect x="538" y="110" width="224" height="86" rx="18" fill="url(#sofaCream)"/>
+    <!-- Gold Accent Throw Pillows -->
+    <rect x="104" y="54" width="78" height="62" rx="14" fill="#B88E26" transform="rotate(-8 143 85)"/>
+    <rect x="654" y="54" width="78" height="62" rx="14" fill="#1E3A5F" transform="rotate(9 693 85)"/>
+    <!-- Brass plinth base -->
+    <rect x="28" y="200" width="784" height="14" rx="5" fill="url(#goldTrim)"/>
+  </g>
+
+  <!-- Travertine Marble & Brass Coffee Table -->
+  <g transform="translate(880, 860)">
+    <ellipse cx="220" cy="72" rx="230" ry="38" fill="#09090B" opacity="0.65"/>
+    <rect x="15" y="12" width="410" height="24" rx="12" fill="#EAE2D3" stroke="url(#goldTrim)" stroke-width="2.5"/>
+    <rect x="75" y="36" width="24" height="44" fill="url(#goldTrim)"/>
+    <rect x="340" y="36" width="24" height="44" fill="url(#goldTrim)"/>
+    <!-- Sculptural gold vase -->
+    <ellipse cx="265" cy="10" rx="24" ry="8" fill="#A67C1E"/>
+    <path d="M248 10 Q242 -26 258 -42 L272 -42 Q288 -26 282 10 Z" fill="url(#goldTrim)"/>
+  </g>
+
+  <!-- Designer Floor Lamp on Right -->
+  <g transform="translate(1590, 440)">
+    <line x1="20" y1="60" x2="20" y2="395" stroke="url(#goldTrim)" stroke-width="6"/>
+    <ellipse cx="20" cy="398" rx="44" ry="12" fill="#1F1B17" stroke="url(#goldTrim)" stroke-width="2"/>
+    <circle cx="20" cy="48" r="34" fill="#FEF3C7" opacity="0.92"/>
+    <circle cx="20" cy="48" r="78" fill="#FDE68A" opacity="0.22" filter="url(#warmBlur)"/>
+  </g>
+</svg>

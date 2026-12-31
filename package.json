@@ -1,0 +1,9 @@
+{
+  "name": "vita-dream-adaptive-design",
+  "version": "2.4.0",
+  "description": "Vita Dream Template #16 — AI Adaptive Design: One Design, Every Size",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

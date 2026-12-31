@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="goldenSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E2E47"/>
+      <stop offset="42%" stop-color="#225B78"/>
+      <stop offset="76%" stop-color="#6DA89D"/>
+      <stop offset="100%" stop-color="#F2C88B"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="72%" cy="32%" r="36%">
+      <stop offset="0%" stop-color="#FFF5D6" stop-opacity="0.88"/>
+      <stop offset="35%" stop-color="#F6CE82" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#F6CE82" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lagoonWater" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="45%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0D5C63"/>
+    </linearGradient>
+    <linearGradient id="towerWhite" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#DCE7F3"/>
+      <stop offset="100%" stop-color="#9CB3CC"/>
+    </linearGradient>
+    <linearGradient id="parkGrass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#166534"/>
+      <stop offset="55%" stop-color="#14532D"/>
+      <stop offset="100%" stop-color="#0B2E1A"/>
+    </linearGradient>
+    <filter id="softBlur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <!-- Golden-hour Sky -->
+  <rect width="1920" height="1080" fill="url(#goldenSky)"/>
+  <rect width="1920" height="1080" fill="url(#sunGlow)"/>
+
+  <!-- Soft sunlit clouds -->
+  <g fill="#FFF7E0" opacity="0.22" filter="url(#softBlur)">
+    <ellipse cx="640" cy="210" rx="220" ry="38"/>
+    <ellipse cx="1440" cy="180" rx="280" ry="44"/>
+    <ellipse cx="1100" cy="285" rx="190" ry="26"/>
+  </g>
+
+  <!-- Distant Eco-Smart Residential Towers -->
+  <g>
+    <!-- Tower 1 -->
+    <rect x="740" y="210" width="128" height="390" rx="6" fill="url(#towerWhite)"/>
+    <rect x="752" y="228" width="104" height="350" fill="#1E3A5F" opacity="0.52"/>
+    <!-- Horizontal sky-garden terraces -->
+    <g fill="#F8FAFC">
+      <rect x="738" y="265" width="132" height="8"/>
+      <rect x="738" y="325" width="132" height="8"/>
+      <rect x="738" y="385" width="132" height="8"/>
+      <rect x="738" y="445" width="132" height="8"/>
+      <rect x="738" y="505" width="132" height="8"/>
+    </g>
+    <rect x="746" y="317" width="116" height="8" fill="#22C55E" opacity="0.8"/>
+    <rect x="746" y="437" width="116" height="8" fill="#22C55E" opacity="0.8"/>
+
+    <!-- Tower 2 (Tallest Flagship) -->
+    <rect x="920" y="135" width="152" height="465" rx="8" fill="url(#towerWhite)"/>
+    <rect x="935" y="158" width="122" height="422" fill="#153254" opacity="0.55"/>
+    <g fill="#F8FAFC">
+      <rect x="918" y="205" width="156" height="9"/>
+      <rect x="918" y="270" width="156" height="9"/>
+      <rect x="918" y="335" width="156" height="9"/>
+      <rect x="918" y="400" width="156" height="9"/>
+      <rect x="918" y="465" width="156" height="9"/>
+    </g>
+    <rect x="928" y="260" width="136" height="10" fill="#16A34A"/>
+    <rect x="928" y="390" width="136" height="10" fill="#16A34A"/>
+    <!-- Golden crown accent -->
+    <rect x="920" y="135" width="152" height="12" fill="#D4AF37"/>
+
+    <!-- Tower 3 -->
+    <rect x="1130" y="200" width="142" height="400" rx="6" fill="url(#towerWhite)"/>
+    <rect x="1144" y="220" width="114" height="360" fill="#1A395E" opacity="0.52"/>
+    <g fill="#F8FAFC">
+      <rect x="1128" y="260" width="146" height="8"/>
+      <rect x="1128" y="325" width="146" height="8"/>
+      <rect x="1128" y="390" width="146" height="8"/>
+      <rect x="1128" y="455" width="146" height="8"/>
+    </g>
+    <rect x="1138" y="317" width="126" height="8" fill="#22C55E"/>
+
+    <!-- Tower 4 (Right) -->
+    <rect x="1335" y="245" width="130" height="355" rx="6" fill="url(#towerWhite)"/>
+    <rect x="1348" y="265" width="104" height="315" fill="#1D3D61" opacity="0.48"/>
+    <rect x="1335" y="245" width="130" height="9" fill="#D4AF37"/>
+  </g>
+
+  <!-- Lush Central Eco-Parkland Base -->
+  <path d="M0 570 Q480 530 960 565 Q1480 600 1920 545 L1920 1080 L0 1080 Z" fill="url(#parkGrass)"/>
+
+  <!-- Shimmering Crystal Turquoise Lagoon -->
+  <path d="M290 735 C480 640 860 630 1230 660 C1560 688 1790 765 1860 880 C1890 950 1720 1050 1320 1050 C920 1050 510 990 320 885 C235 838 220 772 290 735 Z" fill="url(#lagoonWater)" stroke="#F3E5AB" stroke-width="14"/>
+  <!-- Lagoon water reflections & shimmer -->
+  <g fill="#CCFBF1" opacity="0.34">
+    <ellipse cx="995" cy="765" rx="220" ry="12"/>
+    <ellipse cx="1140" cy="835" rx="280" ry="15"/>
+    <ellipse cx="960" cy="915" rx="190" ry="10"/>
+    <ellipse cx="1390" cy="895" rx="165" ry="9"/>
+  </g>
+  <!-- Golden sunlight sparkle on lagoon -->
+  <ellipse cx="1290" cy="780" rx="210" ry="42" fill="#FEF08A" opacity="0.22" filter="url(#softBlur)"/>
+
+  <!-- Curved Lakeside Walking Promenade -->
+  <path d="M240 735 C450 618 870 608 1265 642 C1610 672 1850 755 1910 885" stroke="#F8F3E6" stroke-width="18" fill="none" opacity="0.82"/>
+  <path d="M240 735 C450 618 870 608 1265 642 C1610 672 1850 755 1910 885" stroke="#D4AF37" stroke-width="2" fill="none" stroke-dasharray="18 14"/>
+
+  <!-- Lush Layered Tropical Canopy Clusters -->
+  <g>
+    <circle cx="520" cy="605" r="56" fill="#15803D"/>
+    <circle cx="578" cy="618" r="46" fill="#16A34A"/>
+    <circle cx="635" cy="596" r="50" fill="#14532D"/>
+    <circle cx="715" cy="612" r="44" fill="#22C55E"/>
+    <circle cx="1450" cy="625" r="58" fill="#15803D"/>
+    <circle cx="1520" cy="640" r="52" fill="#16A34A"/>
+    <circle cx="1595" cy="616" r="60" fill="#14532D"/>
+    <circle cx="1675" cy="642" r="54" fill="#22C55E"/>
+    <circle cx="340" cy="940" r="78" fill="#14532D"/>
+    <circle cx="430" cy="985" r="68" fill="#15803D"/>
+    <circle cx="1760" cy="970" r="85" fill="#14532D"/>
+  </g>
+</svg>

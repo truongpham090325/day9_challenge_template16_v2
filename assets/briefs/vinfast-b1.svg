@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="studioBg" cx="62%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#133368"/>
+      <stop offset="45%" stop-color="#081A38"/>
+      <stop offset="100%" stop-color="#030914"/>
+    </radialGradient>
+    <radialGradient id="haloCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#1B75FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050F20" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1F40"/>
+      <stop offset="35%" stop-color="#061226"/>
+      <stop offset="100%" stop-color="#020710"/>
+    </linearGradient>
+    <linearGradient id="carBody" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#F1F6FF"/>
+      <stop offset="28%" stop-color="#BACCE8"/>
+      <stop offset="62%" stop-color="#5B78A6"/>
+      <stop offset="100%" stop-color="#1D3256"/>
+    </linearGradient>
+    <linearGradient id="carRoof" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#14233C"/>
+      <stop offset="50%" stop-color="#294878"/>
+      <stop offset="100%" stop-color="#0C172B"/>
+    </linearGradient>
+    <linearGradient id="glassTint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A162B"/>
+      <stop offset="48%" stop-color="#1D3A68"/>
+      <stop offset="100%" stop-color="#091324"/>
+    </linearGradient>
+    <linearGradient id="ledGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="archBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blurGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <!-- Studio backdrop -->
+  <rect width="1920" height="1080" fill="url(#studioBg)"/>
+  <!-- Architectural studio light rings -->
+  <ellipse cx="1160" cy="460" rx="760" ry="380" fill="url(#haloCyan)"/>
+  <path d="M220 120 Q1140 -40 1920 180" stroke="url(#archBeam)" stroke-width="4" fill="none" opacity="0.65"/>
+  <path d="M320 210 Q1160 60 1920 270" stroke="url(#archBeam)" stroke-width="2" fill="none" opacity="0.35"/>
+  <line x1="0" y1="715" x2="1920" y2="715" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="2"/>
+
+  <!-- Glossy obsidian floor -->
+  <rect x="0" y="715" width="1920" height="365" fill="url(#floorGrad)"/>
+  <!-- Subtle perspective grid on studio floor -->
+  <g stroke="#38BDF8" stroke-opacity="0.11" stroke-width="1.5">
+    <line x1="960" y1="715" x2="160" y2="1080"/>
+    <line x1="1120" y1="715" x2="640" y2="1080"/>
+    <line x1="1280" y1="715" x2="1120" y2="1080"/>
+    <line x1="1440" y1="715" x2="1600" y2="1080"/>
+    <line x1="1600" y1="715" x2="1920" y2="950"/>
+    <line x1="0" y1="790" x2="1920" y2="790"/>
+    <line x1="0" y1="885" x2="1920" y2="885"/>
+    <line x1="0" y1="995" x2="1920" y2="995"/>
+  </g>
+
+  <!-- Overhead softbox light reflection -->
+  <polygon points="860,60 1620,60 1480,150 960,150" fill="#7DD3FC" opacity="0.08" filter="url(#blurGlow)"/>
+  <line x1="910" y1="95" x2="1560" y2="95" stroke="#E0F2FE" stroke-width="5" stroke-linecap="round" opacity="0.55" filter="url(#softGlow)"/>
+
+  <!-- Car Ground Shadow & Reflection -->
+  <ellipse cx="1140" cy="795" rx="525" ry="52" fill="#01040B" opacity="0.92"/>
+  <ellipse cx="1140" cy="810" rx="450" ry="30" fill="#1B75FF" opacity="0.18" filter="url(#blurGlow)"/>
+
+  <!-- Futuristic Flagship Electric SUV (Three-Quarter Front View, Center-Right) -->
+  <g transform="translate(610, 345)">
+    <!-- Reflected silhouette beneath floor -->
+    <g opacity="0.16" transform="translate(0, 880) scale(1, -0.55)">
+      <path d="M90 360 L150 230 L345 145 L725 140 L945 218 L1025 320 L1015 390 L75 390 Z" fill="#60A5FA"/>
+    </g>
+
+    <!-- Rear bumper & body shadow -->
+    <path d="M942 292 L1035 316 C1054 324 1060 355 1044 388 L985 404 L915 392 Z" fill="#112240"/>
+
+    <!-- Main Sculpted SUV Body -->
+    <path d="M62 356 C62 308 82 262 126 242 L262 206 L396 122 C446 96 520 88 640 88 L792 92 C858 96 908 134 958 206 L1028 242 C1048 254 1054 294 1046 346 L1024 386 L90 398 C72 396 62 380 62 356 Z" fill="url(#carBody)" stroke="#DCEBFF" stroke-width="2" stroke-opacity="0.6"/>
+
+    <!-- Sculpted hood crease & aerodynamic shoulder line -->
+    <path d="M124 244 C248 228 368 222 480 225 C648 230 822 216 972 232" stroke="#FFFFFF" stroke-opacity="0.58" stroke-width="3.5" fill="none"/>
+    <path d="M148 286 C320 278 590 272 950 258" stroke="#1E3A6E" stroke-opacity="0.55" stroke-width="4" fill="none"/>
+    <path d="M490 342 L840 326 L868 344 L478 362 Z" fill="#0B1B36" opacity="0.55"/>
+
+    <!-- Panoramic roof & greenhouse -->
+    <path d="M292 208 L412 126 C454 102 534 96 650 96 L784 100 C834 104 880 138 920 198 L652 206 L292 208 Z" fill="url(#glassTint)" stroke="#93C5FD" stroke-width="1.8" stroke-opacity="0.45"/>
+    <!-- Windshield sheen -->
+    <path d="M312 200 L422 132 L542 124 L452 202 Z" fill="#E0F2FE" opacity="0.16"/>
+    <!-- A, B, C pillars -->
+    <line x1="598" y1="100" x2="578" y2="205" stroke="#081224" stroke-width="12"/>
+    <line x1="762" y1="104" x2="778" y2="202" stroke="#081224" stroke-width="10"/>
+    <!-- Chrome window trim -->
+    <path d="M420 124 C470 100 580 96 780 102 C832 106 878 136 914 192" stroke="#E2ECFF" stroke-width="3" fill="none" opacity="0.7"/>
+    <!-- Side mirror -->
+    <path d="M472 205 L518 192 C528 190 534 202 526 212 L482 218 Z" fill="#DCEBFF"/>
+
+    <!-- Front Fascia Grille & Lower Intake -->
+    <path d="M72 308 C118 294 256 292 342 304 L322 384 C232 392 120 392 78 374 Z" fill="#071122"/>
+    <path d="M98 342 L308 342 L298 374 L106 374 Z" fill="#0F2342" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5"/>
+
+    <!-- Signature V-Shaped LED Wing Light Bar (Glow + Core) -->
+    <path d="M84 268 L178 296 L204 328 L234 294 L356 266" stroke="#38BDF8" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.65" filter="url(#softGlow)"/>
+    <path d="M84 268 L178 296 L204 328 L234 294 L356 266" stroke="url(#ledGlow)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <!-- Matrix LED Headlight Modules -->
+    <rect x="92" y="294" width="38" height="12" rx="6" fill="#E0F2FE"/>
+    <rect x="302" y="292" width="44" height="12" rx="6" fill="#E0F2FE"/>
+
+    <!-- Front Wheel Arch & Turbine Alloy Wheel -->
+    <path d="M372 396 C372 318 416 286 476 286 C536 286 580 318 580 396 Z" fill="#040A16"/>
+    <g transform="translate(476, 392)">
+      <circle r="84" fill="#09101D" stroke="#1E293B" stroke-width="4"/>
+      <circle r="60" fill="#162338" stroke="#93C5FD" stroke-width="3"/>
+      <circle r="48" fill="#0B1628"/>
+      <!-- 5-spoke machined alloy spokes -->
+      <g stroke="#E2ECFF" stroke-width="7" stroke-linecap="round">
+        <line x1="0" y1="-54" x2="0" y2="-14"/>
+        <line x1="51" y1="-17" x2="13" y2="-4"/>
+        <line x1="32" y1="44" x2="8" y2="11"/>
+        <line x1="-32" y1="44" x2="-8" y2="11"/>
+        <line x1="-51" y1="-17" x2="-13" y2="-4"/>
+      </g>
+      <circle r="15" fill="#1B75FF" stroke="#FFFFFF" stroke-width="2.5"/>
+    </g>
+
+    <!-- Rear Wheel Arch & Turbine Alloy Wheel -->
+    <path d="M816 376 C816 306 854 278 906 278 C958 278 996 306 996 376 Z" fill="#040A16"/>
+    <g transform="translate(906, 370)">
+      <circle r="74" fill="#09101D" stroke="#1E293B" stroke-width="4"/>
+      <circle r="52" fill="#162338" stroke="#93C5FD" stroke-width="2.5"/>
+      <circle r="40" fill="#0B1628"/>
+      <g stroke="#CBD5E1" stroke-width="6" stroke-linecap="round">
+        <line x1="0" y1="-46" x2="0" y2="-12"/>
+        <line x1="44" y1="-14" x2="11" y2="-3"/>
+        <line x1="27" y1="38" x2="7" y2="10"/>
+        <line x1="-27" y1="38" x2="-7" y2="10"/>
+        <line x1="-44" y1="-14" x2="-11" y2="-3"/>
+      </g>
+      <circle r="12" fill="#1B75FF" stroke="#FFFFFF" stroke-width="2"/>
+    </g>
+
+    <!-- Rim Light Highlight along top edge -->
+    <path d="M398 118 C452 94 548 88 790 94" stroke="#7DD3FC" stroke-width="3" fill="none" opacity="0.85" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- Subtle futuristic HUD data particles in right backdrop -->
+  <g fill="#38BDF8" opacity="0.35">
+    <circle cx="1640" cy="240" r="3"/>
+    <circle cx="1710" cy="295" r="2"/>
+    <circle cx="1580" cy="310" r="2.5"/>
+    <circle cx="1760" cy="390" r="3.5"/>
+    <circle cx="720" cy="220" r="2.5"/>
+    <circle cx="810" cy="180" r="2"/>
+  </g>
+</svg>

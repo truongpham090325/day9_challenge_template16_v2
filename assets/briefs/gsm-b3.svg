@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="promoStage" cx="62%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#0E6B6B"/>
+      <stop offset="48%" stop-color="#063B40"/>
+      <stop offset="100%" stop-color="#02191C"/>
+    </radialGradient>
+    <radialGradient id="aquaBurst" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5DF2E8" stop-opacity="0.52"/>
+      <stop offset="50%" stop-color="#00D2C6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#02191C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plazaFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B3B40"/>
+      <stop offset="100%" stop-color="#021316"/>
+    </linearGradient>
+    <linearGradient id="promoCar" x1="0" y1="0" x2="1" y2="0.9">
+      <stop offset="0%" stop-color="#99FFF8"/>
+      <stop offset="35%" stop-color="#00DFD2"/>
+      <stop offset="75%" stop-color="#009E99"/>
+      <stop offset="100%" stop-color="#055357"/>
+    </linearGradient>
+    <filter id="promoBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <!-- Vibrant Electric Promo Plaza -->
+  <rect width="1920" height="1080" fill="url(#promoStage)"/>
+  <ellipse cx="1160" cy="490" rx="680" ry="370" fill="url(#aquaBurst)"/>
+
+  <!-- Dynamic Concentric Tech Light Rings -->
+  <g fill="none" stroke="#5DF2E8">
+    <ellipse cx="1170" cy="790" rx="560" ry="96" stroke-width="3" stroke-opacity="0.45"/>
+    <ellipse cx="1170" cy="790" rx="690" ry="125" stroke-width="2" stroke-opacity="0.24" stroke-dasharray="28 18"/>
+    <circle cx="1220" cy="420" r="310" stroke-width="2" stroke-opacity="0.22"/>
+    <circle cx="1220" cy="420" r="420" stroke-width="1.5" stroke-opacity="0.14"/>
+  </g>
+
+  <!-- Futuristic Plaza Floor -->
+  <rect x="0" y="725" width="1920" height="355" fill="url(#plazaFloor)"/>
+  <line x1="0" y1="725" x2="1920" y2="725" stroke="#5DF2E8" stroke-opacity="0.35" stroke-width="2.5"/>
+
+  <!-- Floating Celebratory Geometric Ribbon Sparkles -->
+  <g opacity="0.72">
+    <rect x="780" y="210" width="24" height="24" rx="5" fill="#5DF2E8" transform="rotate(24 792 222)"/>
+    <rect x="1590" y="240" width="28" height="28" rx="6" fill="#FDE047" transform="rotate(-18 1604 254)"/>
+    <circle cx="1495" cy="185" r="10" fill="#FFFFFF"/>
+    <circle cx="885" cy="295" r="8" fill="#FDE047"/>
+    <circle cx="1685" cy="360" r="12" fill="#5DF2E8"/>
+    <path d="M1420 265 Q1485 225 1545 275" stroke="#FDE047" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M740 330 Q795 285 845 320" stroke="#5DF2E8" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- Illuminated Podium & Shadow -->
+  <ellipse cx="1150" cy="825" rx="500" ry="52" fill="#010B0D" opacity="0.88"/>
+  <ellipse cx="1150" cy="832" rx="450" ry="30" fill="#00D2C6" opacity="0.28" filter="url(#promoBlur)"/>
+
+  <!-- Sleek Promo Cyan Electric SUV/Crossover -->
+  <g transform="translate(650, 395)">
+    <path d="M62 332 C62 284 88 242 140 220 L292 188 L412 108 C462 84 548 78 660 80 L785 86 C848 92 898 130 946 198 L1006 232 C1026 246 1034 282 1024 334 L1002 372 L86 382 C68 380 62 362 62 332 Z" fill="url(#promoCar)" stroke="#D9FFFC" stroke-width="2.4"/>
+    <path d="M148 242 C328 232 612 222 952 238" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="4" fill="none"/>
+    <path d="M312 190 L428 114 C472 94 550 88 654 90 L772 96 C824 102 868 134 908 190 L612 198 L312 190 Z" fill="#062227" stroke="#A7F3D0" stroke-width="2" stroke-opacity="0.5"/>
+    <path d="M332 182 L440 120 L548 114 L460 184 Z" fill="#FFFFFF" opacity="0.22"/>
+    <line x1="600" y1="92" x2="584" y2="196" stroke="#03161A" stroke-width="11"/>
+    <line x1="756" y1="100" x2="770" y2="194" stroke="#03161A" stroke-width="9"/>
+    <!-- Front Fascia & Bright LED Bar -->
+    <path d="M72 288 C126 274 252 272 332 284 L312 362 C224 368 118 368 76 350 Z" fill="#031A1E"/>
+    <path d="M80 256 L178 282 L202 304 L228 280 L338 252" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.6" filter="url(#promoBlur)"/>
+    <path d="M80 256 L178 282 L202 304 L228 280 L338 252" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <!-- Wheels -->
+    <path d="M352 378 C352 304 394 274 452 274 C510 274 552 304 552 378 Z" fill="#020E11"/>
+    <g transform="translate(452, 372)">
+      <circle r="80" fill="#091619" stroke="#1E363B" stroke-width="4"/>
+      <circle r="56" fill="#0E282D" stroke="#5DF2E8" stroke-width="3"/>
+      <g stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round">
+        <line x1="0" y1="-50" x2="0" y2="-12"/><line x1="48" y1="-16" x2="12" y2="-4"/>
+        <line x1="29" y1="41" x2="7" y2="10"/><line x1="-29" y1="41" x2="-7" y2="10"/>
+        <line x1="-48" y1="-16" x2="-12" y2="-4"/>
+      </g>
+      <circle r="14" fill="#00D2C6" stroke="#FFFFFF" stroke-width="2.5"/>
+    </g>
+    <path d="M792 360 C792 292 830 264 880 264 C930 264 968 292 968 360 Z" fill="#020E11"/>
+    <g transform="translate(880, 354)">
+      <circle r="72" fill="#091619" stroke="#1E363B" stroke-width="4"/>
+      <circle r="50" fill="#0E282D" stroke="#5DF2E8" stroke-width="2.5"/>
+      <g stroke="#CCFBF1" stroke-width="5.5" stroke-linecap="round">
+        <line x1="0" y1="-44" x2="0" y2="-10"/><line x1="42" y1="-14" x2="10" y2="-3"/>
+        <line x1="26" y1="36" x2="6" y2="9"/><line x1="-26" y1="36" x2="-6" y2="9"/>
+        <line x1="-42" y1="-14" x2="-10" y2="-3"/>
+      </g>
+      <circle r="12" fill="#00D2C6" stroke="#FFFFFF" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

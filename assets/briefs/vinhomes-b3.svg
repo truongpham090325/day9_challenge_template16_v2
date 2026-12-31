@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="blueHourSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#040B1A"/>
+      <stop offset="52%" stop-color="#0F2347"/>
+      <stop offset="86%" stop-color="#1D3866"/>
+      <stop offset="100%" stop-color="#2D426B"/>
+    </linearGradient>
+    <radialGradient id="launchGlow" cx="56%" cy="56%" r="48%">
+      <stop offset="0%" stop-color="#F6D57A" stop-opacity="0.45"/>
+      <stop offset="48%" stop-color="#D4AF37" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#081428" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="towerGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A66"/>
+      <stop offset="50%" stop-color="#122647"/>
+      <stop offset="100%" stop-color="#091429"/>
+    </linearGradient>
+    <linearGradient id="goldFacade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCE7A2"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#8C6715"/>
+    </linearGradient>
+    <linearGradient id="plazaReflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E1E3B"/>
+      <stop offset="100%" stop-color="#050B16"/>
+    </linearGradient>
+    <filter id="towerGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <!-- Blue-hour Luxury Sky -->
+  <rect width="1920" height="1080" fill="url(#blueHourSky)"/>
+  <rect width="1920" height="1080" fill="url(#launchGlow)"/>
+
+  <!-- Dramatic Upward Architectural Searchlights -->
+  <polygon points="940,780 780,0 850,0 990,780" fill="#FDE68A" opacity="0.06"/>
+  <polygon points="1220,780 1320,0 1400,0 1270,780" fill="#93C5FD" opacity="0.07"/>
+
+  <!-- Grand Arrival Plaza Ground -->
+  <rect x="0" y="775" width="1920" height="305" fill="url(#plazaReflect)"/>
+
+  <!-- Left Wing Tower -->
+  <g transform="translate(650, 220)">
+    <rect x="0" y="0" width="215" height="560" fill="url(#towerGlass)" stroke="url(#goldFacade)" stroke-width="3"/>
+    <rect x="0" y="0" width="215" height="16" fill="url(#goldFacade)"/>
+    <!-- Warm illuminated balcony bands -->
+    <g fill="#FDE68A" opacity="0.72">
+      <rect x="18" y="45" width="179" height="8" rx="3"/>
+      <rect x="18" y="90" width="179" height="8" rx="3"/>
+      <rect x="18" y="135" width="179" height="8" rx="3"/>
+      <rect x="18" y="180" width="179" height="8" rx="3"/>
+      <rect x="18" y="225" width="179" height="8" rx="3"/>
+      <rect x="18" y="270" width="179" height="8" rx="3"/>
+      <rect x="18" y="315" width="179" height="8" rx="3"/>
+      <rect x="18" y="360" width="179" height="8" rx="3"/>
+      <rect x="18" y="405" width="179" height="8" rx="3"/>
+      <rect x="18" y="450" width="179" height="8" rx="3"/>
+    </g>
+  </g>
+
+  <!-- Center Flagship Crown Tower -->
+  <g transform="translate(915, 95)">
+    <polygon points="140,0 280,52 280,685 0,685 0,52" fill="url(#towerGlass)" stroke="url(#goldFacade)" stroke-width="4"/>
+    <polygon points="140,0 280,52 252,65 140,24 28,65 0,52" fill="url(#goldFacade)"/>
+    <!-- Vertical golden fins -->
+    <line x1="70" y1="36" x2="70" y2="685" stroke="url(#goldFacade)" stroke-width="2.5" opacity="0.75"/>
+    <line x1="140" y1="10" x2="140" y2="685" stroke="url(#goldFacade)" stroke-width="3" opacity="0.9"/>
+    <line x1="210" y1="36" x2="210" y2="685" stroke="url(#goldFacade)" stroke-width="2.5" opacity="0.75"/>
+    <!-- Illuminated Luxury Floors -->
+    <g fill="#FEF08A" opacity="0.82">
+      <rect x="24" y="95" width="232" height="10" rx="4"/>
+      <rect x="24" y="145" width="232" height="10" rx="4"/>
+      <rect x="24" y="195" width="232" height="10" rx="4"/>
+      <rect x="24" y="245" width="232" height="10" rx="4"/>
+      <rect x="24" y="295" width="232" height="10" rx="4"/>
+      <rect x="24" y="345" width="232" height="10" rx="4"/>
+      <rect x="24" y="395" width="232" height="10" rx="4"/>
+      <rect x="24" y="445" width="232" height="10" rx="4"/>
+      <rect x="24" y="495" width="232" height="10" rx="4"/>
+      <rect x="24" y="545" width="232" height="10" rx="4"/>
+    </g>
+    <!-- Grand Podium Entrance Glow -->
+    <rect x="35" y="610" width="210" height="75" rx="8" fill="#F6D57A" opacity="0.28"/>
+    <rect x="65" y="625" width="150" height="60" rx="4" fill="#FEF3C7" opacity="0.75"/>
+  </g>
+
+  <!-- Right Wing Tower -->
+  <g transform="translate(1245, 200)">
+    <rect x="0" y="0" width="225" height="580" fill="url(#towerGlass)" stroke="url(#goldFacade)" stroke-width="3"/>
+    <rect x="0" y="0" width="225" height="16" fill="url(#goldFacade)"/>
+    <g fill="#FDE68A" opacity="0.72">
+      <rect x="18" y="48" width="189" height="8" rx="3"/>
+      <rect x="18" y="96" width="189" height="8" rx="3"/>
+      <rect x="18" y="144" width="189" height="8" rx="3"/>
+      <rect x="18" y="192" width="189" height="8" rx="3"/>
+      <rect x="18" y="240" width="189" height="8" rx="3"/>
+      <rect x="18" y="288" width="189" height="8" rx="3"/>
+      <rect x="18" y="336" width="189" height="8" rx="3"/>
+      <rect x="18" y="384" width="189" height="8" rx="3"/>
+      <rect x="18" y="432" width="189" height="8" rx="3"/>
+      <rect x="18" y="480" width="189" height="8" rx="3"/>
+    </g>
+  </g>
+
+  <!-- Illuminated Arrival Water Fountain Plaza -->
+  <ellipse cx="1055" cy="875" rx="410" ry="62" fill="#0B1F3F" stroke="url(#goldFacade)" stroke-width="5"/>
+  <ellipse cx="1055" cy="875" rx="330" ry="42" fill="#174073" opacity="0.75"/>
+  <!-- Fountain golden water arcs -->
+  <g stroke="#FEF3C7" stroke-width="3" fill="none" opacity="0.78">
+    <path d="M900 870 Q975 760 1055 870"/>
+    <path d="M960 870 Q1008 730 1055 870"/>
+    <path d="M1055 870 Q1102 730 1150 870"/>
+    <path d="M1055 870 Q1135 760 1210 870"/>
+  </g>
+  <ellipse cx="1055" cy="872" rx="220" ry="26" fill="#FDE68A" opacity="0.34" filter="url(#towerGlow)"/>
+
+  <!-- Warm bokeh lights in foreground -->
+  <g fill="#FCE7A2" opacity="0.45">
+    <circle cx="580" cy="795" r="7"/>
+    <circle cx="635" cy="810" r="5"/>
+    <circle cx="1510" cy="805" r="7"/>
+    <circle cx="1565" cy="820" r="5"/>
+  </g>
+</svg>

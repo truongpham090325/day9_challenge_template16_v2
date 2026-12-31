@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vita Dream — AI Adaptive Design | One Design, Every Size</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/styles/main.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Executive Navigation Bar -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="vd-logo">
+          <div class="vd-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="36" height="36" rx="10" fill="url(#vdGrad)"/>
+              <path d="M9 11L18 26L27 11" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="18" cy="11" r="2.6" fill="#7DD3FC"/>
+              <defs>
+                <linearGradient id="vdGrad" x1="0" y1="0" x2="36" y2="36">
+                  <stop stop-color="#2563EB"/>
+                  <stop offset="1" stop-color="#06B6D4"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="vd-brand-text">
+            <span class="vd-title">VITA DREAM</span>
+            <span class="vd-subtitle">AI ADAPTIVE DESIGN • TEMPLATE #16</span>
+          </div>
+        </div>
+        <div class="workflow-lock-pill" title="Toàn bộ 9 Brief và thiết kế tùy chỉnh chạy trên cùng một quy trình khóa chuẩn">
+          <span class="pulse-dot"></span>
+          <span>Workflow v2.4 • LOCKED</span>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Chế độ xem">
+        <button class="nav-tab active" data-view="studio">
+          <span class="nav-icon">⚡</span>
+          <span>Adaptive Studio</span>
+        </button>
+        <button class="nav-tab" data-view="matrix">
+          <span class="nav-icon">▦</span>
+          <span>Kiểm thử 9 Brief (54 Bản)</span>
+        </button>
+        <button class="nav-tab" data-view="business">
+          <span class="nav-icon">◈</span>
+          <span>Giá trị &amp; ROI ($1,000/năm)</span>
+        </button>
+      </nav>
+
+      <div class="topbar-right">
+        <button id="btnDownloadCurrentPack" class="btn btn-primary btn-sm">
+          <span>⬇ Tải trọn bộ ZIP</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Core Positioning Banner -->
+    <section class="hero-strip">
+      <div class="hero-strip-content">
+        <div class="hero-eyebrow">CREATIVE ONCE. ADAPT EVERYWHERE.</div>
+        <h1>Một thiết kế – Mọi kích thước – Không mất nhận diện.</h1>
+        <p class="hero-desc">
+          Resize không phải là kéo giãn hay crop cơ học — mà là <strong>tái bố cục thông minh bằng AI</strong>: bảo toàn nguyên vẹn logo gốc, giữ trọn thông điệp, định tâm chủ thể và tự động thích ứng cho mạng xã hội, website, showroom và biển quảng cáo ngoài trời.
+        </p>
+      </div>
+      <div class="hero-kpis">
+        <div class="kpi-card">
+          <div class="kpi-value">3</div>
+          <div class="kpi-label">Thương hiệu kiểm thử</div>
+          <div class="kpi-sub">VinFast • Vinhomes • GSM</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">9</div>
+          <div class="kpi-label">Thiết kế gốc Master</div>
+          <div class="kpi-sub">0 chỉnh sửa workflow</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value" id="kpiTotalOutputs">54</div>
+          <div class="kpi-label">Phiên bản thích ứng</div>
+          <div class="kpi-sub">Vượt chuẩn ≥ 36 bản</div>
+        </div>
+        <div class="kpi-card accent">
+          <div class="kpi-value">100%</div>
+          <div class="kpi-label">Bảo toàn Logo &amp; Copy</div>
+          <div class="kpi-sub">Δ Tỷ lệ logo = 0.00%</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- VIEW 1: ADAPTIVE STUDIO (5-STEP AUTOMATED WORKFLOW)              -->
+    <!-- ================================================================ -->
+    <main id="view-studio" class="view-section active">
+      <!-- Interactive 5-Step Pipeline Tracker -->
+      <section class="pipeline-bar" aria-label="Quy trình 5 bước Vita Dream">
+        <div class="pipeline-step completed" data-step="1">
+          <span class="step-num">01</span>
+          <div class="step-meta">
+            <strong>Original Design</strong>
+            <span>Đầu vào &amp; Brief</span>
+          </div>
+        </div>
+        <div class="pipeline-arrow">→</div>
+        <div class="pipeline-step completed" data-step="2">
+          <span class="step-num">02</span>
+          <div class="step-meta">
+            <strong>Analyze Layout</strong>
+            <span>Phân tích vùng &amp; DNA</span>
+          </div>
+        </div>
+        <div class="pipeline-arrow">→</div>
+        <div class="pipeline-step completed" data-step="3">
+          <span class="step-num">03</span>
+          <div class="step-meta">
+            <strong>Adaptive Recomposition</strong>
+            <span>Tái bố cục 6 Archetype</span>
+          </div>
+        </div>
+        <div class="pipeline-arrow">→</div>
+        <div class="pipeline-step completed" data-step="4">
+          <span class="step-num">04</span>
+          <div class="step-meta">
+            <strong>Multi-size Generation</strong>
+            <span>Xuất đa nền tảng</span>
+          </div>
+        </div>
+        <div class="pipeline-arrow">→</div>
+        <div class="pipeline-step active" data-step="5">
+          <span class="step-num">05</span>
+          <div class="step-meta">
+            <strong>Final Preview</strong>
+            <span>So sánh &amp; Đánh giá</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="studio-layout">
+        <!-- LEFT SIDEBAR: STEP 1 INPUT DESIGN & SIZE CONFIGURATION -->
+        <aside class="studio-sidebar">
+          <!-- Brand & 9 Brief Selector -->
+          <div class="panel">
+            <div class="panel-header">
+              <span class="step-badge">BƯỚC 1</span>
+              <h2>Chọn Brief kiểm thử (3 Thương hiệu)</h2>
+            </div>
+
+            <div class="brand-pills" id="brandSelector">
+              <button class="brand-pill active" data-brand="vinfast">VinFast</button>
+              <button class="brand-pill" data-brand="vinhomes">Vinhomes</button>
+              <button class="brand-pill" data-brand="gsm">GSM • Xanh SM</button>
+            </div>
+
+            <div class="brief-list" id="briefSelector"></div>
+          </div>
+
+          <!-- Editable Original Design Assets & Copy -->
+          <div class="panel">
+            <div class="panel-header">
+              <span class="step-badge">INPUT</span>
+              <h2>Thành phần Thiết kế gốc</h2>
+              <button id="btnResetBrief" class="btn-link" title="Khôi phục nguyên bản Brief">Khôi phục</button>
+            </div>
+
+            <div class="form-grid">
+              <label class="field">
+                <span>Nhãn chiến dịch (Badge)</span>
+                <input type="text" id="inputBadge" />
+              </label>
+              <label class="field">
+                <span>Tiêu đề chính (Headline)</span>
+                <textarea id="inputHeadline" rows="2"></textarea>
+              </label>
+              <label class="field">
+                <span>Nội dung quảng cáo (Subcopy)</span>
+                <textarea id="inputSubcopy" rows="2"></textarea>
+              </label>
+              <div class="field-row">
+                <label class="field">
+                  <span>Điểm nhấn / Ưu đãi</span>
+                  <input type="text" id="inputHighlight" />
+                </label>
+                <label class="field">
+                  <span>Nút kêu gọi (CTA)</span>
+                  <input type="text" id="inputCta" />
+                </label>
+              </div>
+              <label class="field">
+                <span>Thông tin chân trang / Hotline</span>
+                <input type="text" id="inputFootnote" />
+              </label>
+
+              <!-- Upload Custom Assets (Hero Photo & Brand Logo) -->
+              <div class="upload-row">
+                <label class="upload-box">
+                  <input type="file" id="uploadHero" accept="image/*" hidden />
+                  <span class="upload-icon">🖼</span>
+                  <span>Tải ảnh sản phẩm / nền</span>
+                </label>
+                <label class="upload-box">
+                  <input type="file" id="uploadLogo" accept="image/*,.svg" hidden />
+                  <span class="upload-icon">✦</span>
+                  <span>Tải Logo thương hiệu</span>
+                </label>
+              </div>
+
+              <!-- Focal Point Tuning -->
+              <div class="focal-controls">
+                <div class="focal-header">
+                  <span>Tâm tiêu điểm chủ thể (Focal Anchor)</span>
+                  <span class="mono" id="focalCoordsLabel">X: 60% • Y: 56%</span>
+                </div>
+                <div class="range-pair">
+                  <label>
+                    <span>X</span>
+                    <input type="range" id="focalX" min="20" max="80" value="60" />
+                  </label>
+                  <label>
+                    <span>Y</span>
+                    <input type="range" id="focalY" min="20" max="80" value="56" />
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Target Output Sizes & Custom Pixel Input -->
+          <div class="panel">
+            <div class="panel-header">
+              <span class="step-badge">BƯỚC 4</span>
+              <h2>Danh sách kích thước xuất</h2>
+            </div>
+
+            <div class="format-checklist" id="formatChecklist"></div>
+
+            <div class="custom-size-builder">
+              <div class="custom-size-title">Thêm kích thước tùy chỉnh (Pixel)</div>
+              <div class="custom-size-inputs">
+                <input type="number" id="customWidth" placeholder="Rộng (px)" value="1200" min="300" max="4096" />
+                <span class="times">×</span>
+                <input type="number" id="customHeight" placeholder="Cao (px)" value="628" min="150" max="4096" />
+                <button id="btnAddCustomSize" class="btn btn-secondary btn-sm">+ Thêm</button>
+              </div>
+              <div class="quick-custom-presets">
+                <button class="chip-preset" data-w="1200" data-h="628" data-name="FB Link Ad">1200×628</button>
+                <button class="chip-preset" data-w="728" data-h="240" data-name="Web Leaderboard">728×240</button>
+                <button class="chip-preset" data-w="1080" data-h="1620" data-name="DOOH Standee">1080×1620</button>
+                <button class="chip-preset" data-w="2400" data-h="800" data-name="Billboard OOH">2400×800</button>
+              </div>
+            </div>
+
+            <button id="btnRunWorkflow" class="btn btn-primary btn-full">
+              <span>⚡ Chạy quy trình AI Adaptive Recomposition</span>
+            </button>
+          </div>
+        </aside>
+
+        <!-- RIGHT MAIN WORKSPACE: STEP 2 MASTER ANALYSIS + STEP 3/4/5 GALLERY -->
+        <div class="studio-main">
+          <!-- STEP 2: ORIGINAL DESIGN + AI LAYOUT ANALYSIS PANEL -->
+          <section class="panel master-panel">
+            <div class="panel-header wrap">
+              <div class="panel-title-group">
+                <span class="step-badge step-2">BƯỚC 2 • ANALYZE LAYOUT</span>
+                <div>
+                  <h2 id="masterBriefTitle">VinFast • Brief 1: Ra mắt mẫu xe điện mới</h2>
+                  <p id="masterBriefObjective" class="muted-text"></p>
+                </div>
+              </div>
+              <div class="toolbar-toggles">
+                <label class="toggle-chip">
+                  <input type="checkbox" id="toggleMasterAnalysis" checked />
+                  <span>Phân tích vùng AI</span>
+                </label>
+                <label class="toggle-chip">
+                  <input type="checkbox" id="toggleMasterSafeZone" />
+                  <span>Vùng an toàn</span>
+                </label>
+                <button id="btnDownloadMaster" class="btn btn-ghost btn-sm">⬇ Tải Master PNG</button>
+              </div>
+            </div>
+
+            <div class="master-grid">
+              <div class="master-canvas-wrap">
+                <div class="ratio-pill-float">ORIGINAL MASTER • 16:9 (1920×1080)</div>
+                <canvas id="masterCanvas" class="master-canvas"></canvas>
+              </div>
+
+              <!-- Extracted Design DNA Summary -->
+              <div class="analysis-sidebar">
+                <div class="analysis-title">Kết quả AI Layout Analysis</div>
+                <div class="analysis-cards" id="analysisCards"></div>
+                <div class="brand-palette-strip" id="brandPaletteStrip"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- STEP 3, 4 & 5: ADAPTIVE MULTI-SIZE GALLERY & COMPARISON CONTROLS -->
+          <section class="panel gallery-panel">
+            <div class="panel-header wrap">
+              <div class="panel-title-group">
+                <span class="step-badge step-5">BƯỚC 3–5 • MULTI-SIZE PREVIEW</span>
+                <div>
+                  <h2>Thư viện Phiên bản Thích ứng (<span id="activeVariantCount">6</span> kích thước)</h2>
+                  <p class="muted-text">Tự động tái bố cục theo từng tỷ lệ • Nhấn vào từng phiên bản để xem so sánh phóng lớn &amp; bảng điểm 6 tiêu chí</p>
+                </div>
+              </div>
+
+              <div class="gallery-controls">
+                <div class="segmented-control" id="renderModeControl" role="group" aria-label="Chế độ hiển thị so sánh">
+                  <button class="seg-btn active" data-mode="adaptive">✨ AI Adaptive</button>
+                  <button class="seg-btn" data-mode="naive-crop">⚠ Crop cơ học</button>
+                  <button class="seg-btn" data-mode="naive-stretch">⚠ Kéo giãn cơ học</button>
+                </div>
+
+                <label class="toggle-chip">
+                  <input type="checkbox" id="toggleGallerySafeZone" />
+                  <span>Safe Zones</span>
+                </label>
+                <label class="toggle-chip">
+                  <input type="checkbox" id="toggleGalleryHud" />
+                  <span>AI Zones</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Automated Rubric Summary Strip -->
+            <div class="rubric-strip" id="rubricSummaryStrip"></div>
+
+            <!-- Multi-Size Adaptive Gallery -->
+            <div class="adaptive-gallery" id="adaptiveGallery"></div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- ================================================================ -->
+    <!-- VIEW 2: 3 BRANDS × 9 BRIEFS × 6 SIZES = 54 OUTPUTS PROOF MATRIX  -->
+    <!-- ================================================================ -->
+    <main id="view-matrix" class="view-section">
+      <section class="panel matrix-header-panel">
+        <div class="panel-header wrap">
+          <div>
+            <span class="step-badge step-5">KIỂM THỬ TOÀN DIỆN • ZERO WORKFLOW EDITS</span>
+            <h2>Chứng minh nhất quán: 3 Thương hiệu × 9 Brief × 6 Kích thước = 54 Phiên bản</h2>
+            <p class="muted-text">
+              Toàn bộ 9 thiết kế gốc và 54 phiên bản thích ứng bên dưới được sinh ra bởi <strong>duy nhất 1 template Vita Dream v2.4</strong> mà không chỉnh sửa bất kỳ quy tắc hay workflow nào giữa các thương hiệu.
+            </p>
+          </div>
+          <div class="matrix-actions">
+            <div class="segmented-control" id="matrixBrandFilter">
+              <button class="seg-btn active" data-filter="all">Tất cả (9 Brief)</button>
+              <button class="seg-btn" data-filter="vinfast">VinFast (3)</button>
+              <button class="seg-btn" data-filter="vinhomes">Vinhomes (3)</button>
+              <button class="seg-btn" data-filter="gsm">GSM • Xanh SM (3)</button>
+            </div>
+            <button id="btnDownloadAll54" class="btn btn-primary btn-sm">
+              <span>⬇ Tải toàn bộ 54 thiết kế (.ZIP)</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div id="matrixContainer" class="matrix-container"></div>
+    </main>
+
+    <!-- ================================================================ -->
+    <!-- VIEW 3: BUSINESS VALUE & $1,000/YEAR ROI CALCULATOR              -->
+    <!-- ================================================================ -->
+    <main id="view-business" class="view-section">
+      <div class="business-grid">
+        <section class="panel">
+          <div class="panel-header">
+            <span class="step-badge step-2">GIÁ TRỊ KINH DOANH</span>
+            <h2>Định vị Giải pháp Doanh nghiệp — Vì sao xứng đáng ≥ $1,000/năm?</h2>
+          </div>
+          <p class="business-lead">
+            Một chiến dịch thương hiệu lớn (VinFast, Vinhomes, GSM) cần xuất hiện đồng bộ trên ít nhất <strong>6 nhóm điểm chạm hiển thị</strong>. Thay vì tốn hàng giờ thiết kế lại thủ công và đối mặt rủi ro sai lệch nhận diện, Vita Dream tự động hóa toàn bộ quá trình chuyển đổi kích thước trong chưa đầy 1 giây.
+          </p>
+
+          <div class="channel-grid">
+            <div class="channel-card">
+              <span class="ch-ratio">1:1 • 4:5</span>
+              <h4>Mạng xã hội (Social Ads)</h4>
+              <p>Facebook Feed, Instagram Carousel, LinkedIn — tối ưu tỷ lệ hiển thị và độ đọc trên di động.</p>
+            </div>
+            <div class="channel-card">
+              <span class="ch-ratio">16:9 • 3:1</span>
+              <h4>Website &amp; Digital Banner</h4>
+              <p>Hero Banner, Display Leaderboard, YouTube Thumbnail với bố cục ngang bất đối xứng chuẩn editorial.</p>
+            </div>
+            <div class="channel-card">
+              <span class="ch-ratio">9:16</span>
+              <h4>Ứng dụng di động &amp; Story</h4>
+              <p>Splash screen, Reels, TikTok, in-app banner chừa sẵn vùng an toàn UI trên/dưới.</p>
+            </div>
+            <div class="channel-card">
+              <span class="ch-ratio">16:9 • 9:16</span>
+              <h4>Màn hình tại Showroom</h4>
+              <p>LED wall ngang và màn hình standee dọc sắc nét độ phân giải cao không méo sản phẩm.</p>
+            </div>
+            <div class="channel-card">
+              <span class="ch-ratio">3:1 • Tùy chỉnh</span>
+              <h4>Biển quảng cáo ngoài trời (OOH)</h4>
+              <p>Billboard đại lộ và banner ngang cực rộng với tiêu đề tương phản cao đọc rõ từ xa.</p>
+            </div>
+            <div class="channel-card">
+              <span class="ch-ratio">2:3 • 9:16</span>
+              <h4>Màn hình Khu đô thị &amp; Điểm dịch vụ</h4>
+              <p>LCD thang máy Vinhomes, sảnh đón sân bay GSM, poster điểm chạm chuẩn nhận diện.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel roi-panel">
+          <div class="panel-header">
+            <span class="step-badge step-5">MÔ PHỎNG ROI THỰC TẾ</span>
+            <h2>Tính toán Tiết kiệm Chi phí Sản xuất Quảng cáo</h2>
+          </div>
+
+          <div class="roi-inputs">
+            <label class="field">
+              <span>Số chiến dịch quảng cáo / tháng: <strong id="roiCampaignsVal">12</strong></span>
+              <input type="range" id="roiCampaigns" min="2" max="50" value="12" />
+            </label>
+            <label class="field">
+              <span>Số kích thước cần xuất / chiến dịch: <strong id="roiSizesVal">6</strong></span>
+              <input type="range" id="roiSizes" min="4" max="15" value="6" />
+            </label>
+            <label class="field">
+              <span>Thời gian chỉnh sửa thủ công / kích thước (phút): <strong id="roiMinsVal">25</strong> phút</span>
+              <input type="range" id="roiMins" min="10" max="60" value="25" />
+            </label>
+            <label class="field">
+              <span>Chi phí nhân sự thiết kế trung bình ($/giờ): <strong id="roiRateVal">$18</strong>/giờ</span>
+              <input type="range" id="roiRate" min="8" max="60" value="18" />
+            </label>
+          </div>
+
+          <div class="roi-results">
+            <div class="roi-metric">
+              <span>Số ấn phẩm tạo ra / năm</span>
+              <strong id="roiAssetsYear">864</strong>
+            </div>
+            <div class="roi-metric">
+              <span>Giờ thiết kế tiết kiệm / năm</span>
+              <strong id="roiHoursSaved">342 giờ</strong>
+            </div>
+            <div class="roi-metric highlight">
+              <span>Chi phí tiết kiệm ròng / năm</span>
+              <strong id="roiMoneySaved">$6,156</strong>
+            </div>
+            <div class="roi-metric accent">
+              <span>Tỷ suất hoàn vốn trên gói $1,000/năm</span>
+              <strong id="roiMultiple">6.2× ROI</strong>
+            </div>
+          </div>
+
+          <div class="roi-proof-box">
+            <strong>Điểm hòa vốn:</strong> Chỉ sau <span id="roiBreakEven">2 tháng</span> triển khai, template Vita Dream AI Adaptive Design đã hoàn toàn thu hồi chi phí bản quyền $1,000/năm — chưa tính lợi ích ra mắt chiến dịch nhanh hơn 95% và loại bỏ 100% lỗi sai nhận diện thương hiệu.
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- ================================================================ -->
+  <!-- SIDE-BY-SIDE COMPARISON & 6-CRITERIA QUALITY INSPECTION MODAL    -->
+  <!-- ================================================================ -->
+  <div id="compareModal" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div>
+          <span class="step-badge step-5" id="modalRatioBadge">9:16</span>
+          <h3 id="modalTitle">So sánh Trực quan &amp; Đánh giá Chất lượng</h3>
+          <p id="modalSubtitle" class="muted-text"></p>
+        </div>
+        <div class="modal-header-actions">
+          <button id="btnModalDownload" class="btn btn-primary btn-sm">⬇ Tải ảnh PNG gốc</button>
+          <button id="btnCloseModal" class="btn btn-ghost btn-sm" aria-label="Đóng">✕ Đóng</button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="compare-trio">
+          <div class="compare-col">
+            <div class="compare-label">
+              <span>1. Thiết kế gốc (Master 16:9)</span>
+              <span class="tag-neutral">Nguồn gốc</span>
+            </div>
+            <div class="compare-canvas-stage">
+              <canvas id="modalMasterCanvas"></canvas>
+            </div>
+          </div>
+
+          <div class="compare-col featured">
+            <div class="compare-label">
+              <span>2. Vita Dream AI Adaptive Recomposition</span>
+              <span class="tag-pass">✓ Tái bố cục thông minh</span>
+            </div>
+            <div class="compare-canvas-stage">
+              <canvas id="modalAdaptiveCanvas"></canvas>
+            </div>
+          </div>
+
+          <div class="compare-col">
+            <div class="compare-label">
+              <span>3. Crop / Kéo giãn cơ học (Không đạt)</span>
+              <div class="mini-switch">
+                <button class="mini-btn active" data-naive="crop">Crop</button>
+                <button class="mini-btn" data-naive="stretch">Stretch</button>
+              </div>
+            </div>
+            <div class="compare-canvas-stage">
+              <canvas id="modalNaiveCanvas"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-rubric-section">
+          <div class="modal-rubric-header">
+            <h4>Bảng đánh giá 6 Tiêu chuẩn Thiết kế (Automated Quality Audit)</h4>
+            <div class="overall-score-pill" id="modalOverallScore">99 / 100 • ĐẠT CHUẨN</div>
+          </div>
+          <div class="criteria-grid" id="modalCriteriaGrid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

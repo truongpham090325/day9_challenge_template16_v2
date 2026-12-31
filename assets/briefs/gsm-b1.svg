@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="cityDaySky" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#052E36"/>
+      <stop offset="45%" stop-color="#0B5560"/>
+      <stop offset="80%" stop-color="#22A6A0"/>
+      <stop offset="100%" stop-color="#A7F3D0"/>
+    </linearGradient>
+    <linearGradient id="boulevardRoad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E2F36"/>
+      <stop offset="100%" stop-color="#0A161A"/>
+    </linearGradient>
+    <linearGradient id="cyanSedan" x1="0" y1="0" x2="1" y2="0.9">
+      <stop offset="0%" stop-color="#70FFF3"/>
+      <stop offset="35%" stop-color="#00D2C6"/>
+      <stop offset="75%" stop-color="#009B97"/>
+      <stop offset="100%" stop-color="#04595D"/>
+    </linearGradient>
+    <linearGradient id="glassSedan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#062126"/>
+      <stop offset="55%" stop-color="#144E58"/>
+      <stop offset="100%" stop-color="#04181C"/>
+    </linearGradient>
+    <filter id="motionGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <!-- Modern Eco-Smart City Sky -->
+  <rect width="1920" height="1080" fill="url(#cityDaySky)"/>
+  <!-- Bright morning sun bloom -->
+  <circle cx="1520" cy="210" r="240" fill="#CCFBF1" opacity="0.22" filter="url(#motionGlow)"/>
+
+  <!-- Contemporary City Glass Skyline -->
+  <g fill="#0A3A42" opacity="0.65">
+    <rect x="460" y="180" width="140" height="460" rx="6"/>
+    <rect x="640" y="110" width="160" height="530" rx="6"/>
+    <rect x="850" y="230" width="130" height="410" rx="6"/>
+    <rect x="1030" y="140" width="175" height="500" rx="6"/>
+    <rect x="1260" y="200" width="150" height="440" rx="6"/>
+    <rect x="1450" y="150" width="185" height="490" rx="6"/>
+    <rect x="1670" y="250" width="150" height="390" rx="6"/>
+  </g>
+  <!-- Crisp glass reflections on towers -->
+  <g stroke="#5EEAD4" stroke-opacity="0.22" stroke-width="3">
+    <line x1="680" y1="130" x2="680" y2="620"/>
+    <line x1="720" y1="130" x2="720" y2="620"/>
+    <line x1="1080" y1="160" x2="1080" y2="620"/>
+    <line x1="1130" y1="160" x2="1130" y2="620"/>
+    <line x1="1500" y1="170" x2="1500" y2="620"/>
+  </g>
+
+  <!-- Leafy Urban Boulevard Trees -->
+  <g opacity="0.88">
+    <circle cx="540" cy="610" r="68" fill="#0F766E"/>
+    <circle cx="620" cy="620" r="56" fill="#10B981"/>
+    <circle cx="1390" cy="615" r="72" fill="#0F766E"/>
+    <circle cx="1475" cy="622" r="58" fill="#10B981"/>
+    <circle cx="1740" cy="600" r="78" fill="#0D5C56"/>
+  </g>
+
+  <!-- Clean Modern Avenue Asphalt -->
+  <rect x="0" y="660" width="1920" height="420" fill="url(#boulevardRoad)"/>
+  <!-- Speed motion lane lines -->
+  <g stroke="#5EEAD4" stroke-linecap="round" opacity="0.38">
+    <line x1="140" y1="840" x2="480" y2="840" stroke-width="7"/>
+    <line x1="1520" y1="840" x2="1880" y2="840" stroke-width="7"/>
+    <line x1="340" y1="955" x2="880" y2="955" stroke-width="4" opacity="0.24"/>
+    <line x1="1160" y1="955" x2="1780" y2="955" stroke-width="4" opacity="0.24"/>
+  </g>
+
+  <!-- Electric Energy Motion Trails behind car -->
+  <path d="M1380 580 L1900 560" stroke="#5DF2E8" stroke-width="6" opacity="0.45" filter="url(#motionGlow)"/>
+  <path d="M1420 655 L1910 645" stroke="#00D2C6" stroke-width="10" opacity="0.45" filter="url(#motionGlow)"/>
+
+  <!-- Ground shadow -->
+  <ellipse cx="1140" cy="832" rx="485" ry="44" fill="#020B0D" opacity="0.88"/>
+  <ellipse cx="1140" cy="842" rx="410" ry="22" fill="#00D2C6" opacity="0.22" filter="url(#motionGlow)"/>
+
+  <!-- Sleek Cyan-Turquoise Electric Taxi Sedan (Center-Right) -->
+  <g transform="translate(650, 415)">
+    <!-- Roof Taxi Light Sign (clean geometric cyan dome) -->
+    <path d="M485 68 L595 68 C606 68 614 86 608 98 L472 98 C466 86 474 68 485 68 Z" fill="#FFFFFF" stroke="#00D2C6" stroke-width="4"/>
+    <rect x="498" y="77" width="84" height="10" rx="5" fill="#00D2C6"/>
+
+    <!-- Main Aerodynamic Electric Sedan Silhouette -->
+    <path d="M58 318 C58 274 82 232 135 212 L292 184 L418 106 C468 84 548 80 655 82 C735 84 805 118 872 182 L965 214 C992 224 1002 262 994 316 L972 356 L86 364 C68 362 58 346 58 318 Z" fill="url(#cyanSedan)" stroke="#B5FFF9" stroke-width="2.2" stroke-opacity="0.72"/>
+
+    <!-- Sculpted Aero Door Lines -->
+    <path d="M148 228 C330 218 615 210 936 226" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="3.5" fill="none"/>
+    <path d="M268 286 L862 272" stroke="#044B4F" stroke-opacity="0.5" stroke-width="4" fill="none"/>
+
+    <!-- Sleek Panoramic Greenhouse -->
+    <path d="M312 184 L432 112 C476 92 552 88 648 90 C715 92 775 118 832 174 L585 186 L312 184 Z" fill="url(#glassSedan)" stroke="#99F6E4" stroke-width="2" stroke-opacity="0.5"/>
+    <path d="M332 176 L442 116 L545 110 L458 178 Z" fill="#CCFBF1" opacity="0.22"/>
+    <line x1="595" y1="92" x2="578" y2="184" stroke="#051B1F" stroke-width="11"/>
+    <line x1="742" y1="104" x2="758" y2="178" stroke="#051B1F" stroke-width="9"/>
+
+    <!-- Front Grille & Glowing EV Daytime Running Lights -->
+    <path d="M68 274 C122 260 248 258 326 270 L306 346 C220 352 116 352 74 334 Z" fill="#041E22"/>
+    <path d="M78 242 L176 268 L198 288 L224 266 L332 238" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.55" filter="url(#motionGlow)"/>
+    <path d="M78 242 L176 268 L198 288 L224 266 L332 238" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+
+    <!-- Front Wheel -->
+    <path d="M342 362 C342 290 382 260 438 260 C494 260 534 290 534 362 Z" fill="#031114"/>
+    <g transform="translate(438, 356)">
+      <circle r="76" fill="#0A171A" stroke="#1E363B" stroke-width="4"/>
+      <circle r="54" fill="#112A2F" stroke="#5DF2E8" stroke-width="3"/>
+      <g stroke="#E0FFFC" stroke-width="6.5" stroke-linecap="round">
+        <line x1="0" y1="-48" x2="0" y2="-12"/>
+        <line x1="46" y1="-15" x2="12" y2="-4"/>
+        <line x1="28" y1="39" x2="7" y2="10"/>
+        <line x1="-28" y1="39" x2="-7" y2="10"/>
+        <line x1="-46" y1="-15" x2="-12" y2="-4"/>
+      </g>
+      <circle r="13" fill="#00D2C6" stroke="#FFFFFF" stroke-width="2.5"/>
+    </g>
+
+    <!-- Rear Wheel -->
+    <path d="M770 344 C770 280 806 254 854 254 C902 254 938 280 938 344 Z" fill="#031114"/>
+    <g transform="translate(854, 340)">
+      <circle r="68" fill="#0A171A" stroke="#1E363B" stroke-width="4"/>
+      <circle r="48" fill="#112A2F" stroke="#5DF2E8" stroke-width="2.5"/>
+      <g stroke="#CCFBF1" stroke-width="5.5" stroke-linecap="round">
+        <line x1="0" y1="-42" x2="0" y2="-10"/>
+        <line x1="40" y1="-13" x2="10" y2="-3"/>
+        <line x1="25" y1="34" x2="6" y2="9"/>
+        <line x1="-25" y1="34" x2="-6" y2="9"/>
+        <line x1="-40" y1="-13" x2="-10" y2="-3"/>
+      </g>
+      <circle r="11" fill="#00D2C6" stroke="#FFFFFF" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

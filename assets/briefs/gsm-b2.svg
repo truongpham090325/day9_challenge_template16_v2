@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="airportSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05232B"/>
+      <stop offset="48%" stop-color="#0F4C5C"/>
+      <stop offset="100%" stop-color="#6DD5CD"/>
+    </linearGradient>
+    <linearGradient id="canopySteel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E2F4F3"/>
+      <stop offset="50%" stop-color="#9BD3D0"/>
+      <stop offset="100%" stop-color="#4A8D92"/>
+    </linearGradient>
+    <linearGradient id="curbGround" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E343B"/>
+      <stop offset="100%" stop-color="#0A171C"/>
+    </linearGradient>
+    <linearGradient id="luxCyanBody" x1="0" y1="0" x2="1" y2="0.9">
+      <stop offset="0%" stop-color="#89FFF6"/>
+      <stop offset="35%" stop-color="#00D2C6"/>
+      <stop offset="75%" stop-color="#008C8C"/>
+      <stop offset="100%" stop-color="#044E54"/>
+    </linearGradient>
+    <filter id="airGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <!-- Crisp Morning Airport Sky -->
+  <rect width="1920" height="1080" fill="url(#airportSky)"/>
+
+  <!-- Sleek Distant Commercial Aircraft Ascending in Sky -->
+  <g transform="translate(1320, 155) rotate(-14)" opacity="0.72">
+    <path d="M0 16 L130 6 L160 12 L130 22 L0 22 Z" fill="#FFFFFF"/>
+    <path d="M54 14 L84 -18 L100 -18 L82 14 Z" fill="#E0FFFC"/>
+    <path d="M58 18 L92 46 L106 46 L86 18 Z" fill="#CCFBF1"/>
+    <path d="M6 16 L-12 -4 L4 -4 L20 14 Z" fill="#FFFFFF"/>
+    <line x1="-180" y1="18" x2="-12" y2="18" stroke="#FFFFFF" stroke-width="4" stroke-opacity="0.35"/>
+  </g>
+
+  <!-- Modern International Airport Terminal Glass Facade -->
+  <rect x="460" y="295" width="1460" height="410" fill="#0B2E38" opacity="0.82"/>
+  <g stroke="#70FFF3" stroke-opacity="0.22" stroke-width="2">
+    <line x1="620" y1="295" x2="620" y2="705"/>
+    <line x1="820" y1="295" x2="820" y2="705"/>
+    <line x1="1020" y1="295" x2="1020" y2="705"/>
+    <line x1="1220" y1="295" x2="1220" y2="705"/>
+    <line x1="1420" y1="295" x2="1420" y2="705"/>
+    <line x1="1620" y1="295" x2="1620" y2="705"/>
+    <line x1="460" y1="430" x2="1920" y2="430"/>
+    <line x1="460" y1="565" x2="1920" y2="565"/>
+  </g>
+  <!-- Warm terminal interior illumination -->
+  <rect x="520" y="450" width="1320" height="220" fill="#FEF3C7" opacity="0.09" filter="url(#airGlow)"/>
+
+  <!-- Sweeping Curved Architectural Airport Canopy Roof -->
+  <path d="M220 310 Q1080 120 1920 265 L1920 325 Q1080 195 250 355 Z" fill="url(#canopySteel)"/>
+  <path d="M250 355 Q1080 195 1920 325" stroke="#FFFFFF" stroke-width="4" fill="none" opacity="0.8"/>
+  <!-- Architectural V-Columns supporting canopy -->
+  <g stroke="#CBECEB" stroke-width="16" stroke-linecap="round">
+    <line x1="650" y1="705" x2="610" y2="290"/>
+    <line x1="650" y1="705" x2="710" y2="275"/>
+    <line x1="1380" y1="705" x2="1340" y2="245"/>
+    <line x1="1380" y1="705" x2="1440" y2="255"/>
+  </g>
+
+  <!-- Airport Departure Curbside Apron -->
+  <rect x="0" y="695" width="1920" height="385" fill="url(#curbGround)"/>
+  <rect x="0" y="695" width="1920" height="24" fill="#99F6E4" opacity="0.35"/>
+  <line x1="0" y1="719" x2="1920" y2="719" stroke="#00D2C6" stroke-width="4"/>
+
+  <!-- Subtle Airport Punctuality Halo Ring behind Car -->
+  <circle cx="1150" cy="610" r="300" fill="#00D2C6" opacity="0.14" filter="url(#airGlow)"/>
+
+  <!-- Car Ground Shadow -->
+  <ellipse cx="1140" cy="842" rx="485" ry="44" fill="#020A0D" opacity="0.9"/>
+
+  <!-- Pristine Cyan Luxury Electric Sedan at Airport Curbside -->
+  <g transform="translate(650, 425)">
+    <path d="M60 318 C60 274 84 232 136 212 L292 184 L418 106 C468 84 550 80 658 82 C738 84 808 118 874 182 L968 214 C994 224 1004 262 996 316 L974 356 L86 364 C68 362 60 346 60 318 Z" fill="url(#luxCyanBody)" stroke="#D0FFFB" stroke-width="2.2"/>
+    <path d="M148 228 C330 218 615 210 936 226" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="3.5" fill="none"/>
+    <path d="M312 184 L432 112 C476 92 552 88 648 90 C715 92 775 118 832 174 L585 186 L312 184 Z" fill="#07252B" stroke="#99F6E4" stroke-width="2" stroke-opacity="0.5"/>
+    <path d="M332 176 L442 116 L545 110 L458 178 Z" fill="#E0FFFC" opacity="0.25"/>
+    <line x1="595" y1="92" x2="578" y2="184" stroke="#04181C" stroke-width="11"/>
+    <line x1="742" y1="104" x2="758" y2="178" stroke="#04181C" stroke-width="9"/>
+    <!-- Front Fascia & LED Wing -->
+    <path d="M70 274 C122 260 248 258 326 270 L306 346 C220 352 116 352 74 334 Z" fill="#041E22"/>
+    <path d="M78 242 L176 268 L198 288 L224 266 L332 238" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <!-- Wheels -->
+    <path d="M342 362 C342 290 382 260 438 260 C494 260 534 290 534 362 Z" fill="#031114"/>
+    <g transform="translate(438, 356)">
+      <circle r="76" fill="#0A171A" stroke="#223E45" stroke-width="4"/>
+      <circle r="54" fill="#112A2F" stroke="#5DF2E8" stroke-width="3"/>
+      <g stroke="#E0FFFC" stroke-width="6.5" stroke-linecap="round">
+        <line x1="0" y1="-48" x2="0" y2="-12"/><line x1="46" y1="-15" x2="12" y2="-4"/>
+        <line x1="28" y1="39" x2="7" y2="10"/><line x1="-28" y1="39" x2="-7" y2="10"/>
+        <line x1="-46" y1="-15" x2="-12" y2="-4"/>
+      </g>
+      <circle r="13" fill="#00D2C6" stroke="#FFFFFF" stroke-width="2.5"/>
+    </g>
+    <path d="M770 344 C770 280 806 254 854 254 C902 254 938 280 938 344 Z" fill="#031114"/>
+    <g transform="translate(854, 340)">
+      <circle r="68" fill="#0A171A" stroke="#223E45" stroke-width="4"/>
+      <circle r="48" fill="#112A2F" stroke="#5DF2E8" stroke-width="2.5"/>
+      <g stroke="#CCFBF1" stroke-width="5.5" stroke-linecap="round">
+        <line x1="0" y1="-42" x2="0" y2="-10"/><line x1="40" y1="-13" x2="10" y2="-3"/>
+        <line x1="25" y1="34" x2="6" y2="9"/><line x1="-25" y1="34" x2="-6" y2="9"/>
+        <line x1="-40" y1="-13" x2="-10" y2="-3"/>
+      </g>
+      <circle r="11" fill="#00D2C6" stroke="#FFFFFF" stroke-width="2"/>
+    </g>
+
+    <!-- Elegant Silver Carry-On Suitcase beside rear door -->
+    <g transform="translate(960, 222)">
+      <line x1="24" y1="-42" x2="24" y2="4" stroke="#E2E8F0" stroke-width="4"/>
+      <line x1="48" y1="-42" x2="48" y2="4" stroke="#E2E8F0" stroke-width="4"/>
+      <line x1="20" y1="-42" x2="52" y2="-42" stroke="#00D2C6" stroke-width="7" stroke-linecap="round"/>
+      <rect x="4" y="4" width="64" height="104" rx="12" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2.5"/>
+      <line x1="16" y1="22" x2="56" y2="22" stroke="#94A3B8" stroke-width="2"/>
+      <line x1="16" y1="44" x2="56" y2="44" stroke="#94A3B8" stroke-width="2"/>
+      <line x1="16" y1="66" x2="56" y2="66" stroke="#94A3B8" stroke-width="2"/>
+      <line x1="16" y1="88" x2="56" y2="88" stroke="#94A3B8" stroke-width="2"/>
+      <circle cx="16" cy="114" r="6" fill="#1E293B"/>
+      <circle cx="56" cy="114" r="6" fill="#1E293B"/>
+    </g>
+  </g>
+</svg>
