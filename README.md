@@ -41,3 +41,25 @@ node server.mjs
 ```
 
 Sau đó mở trình duyệt tại `http://127.0.0.1:4173`.
+
+## 5. Hướng dẫn Deploy lên Render
+
+Dự án đã được cấu hình sẵn để deploy lên **Render** theo cả 2 cách (không cần cài đặt thư viện ngoài):
+
+### Cách 1: Deploy bằng Blueprint / Static Site (Khuyên dùng — Miễn phí, tốc độ CDN, không bị sleep)
+1. Push toàn bộ mã nguồn dự án lên GitHub.
+2. Vào [Render Dashboard](https://dashboard.render.com/) → chọn **New +** → **Blueprint** (tự nhận file `render.yaml`), hoặc chọn **New +** → **Static Site**.
+3. Kết nối repository GitHub của bạn với cấu hình:
+   - **Build Command**: *(để trống)*
+   - **Publish Directory**: `.`
+4. Nhấn **Create Static Site** — Render sẽ publish và cấp URL HTTPS sau khoảng 10–15 giây.
+
+### Cách 2: Deploy dạng Node.js Web Service
+Nếu bạn chọn **New +** → **Web Service** trên Render:
+- **Runtime**: `Node`
+- **Build Command**: `npm run build` *(hoặc để trống)*
+- **Start Command**: `npm start`
+- **Health Check Path**: `/healthz`
+
+File `server.mjs` đã lắng nghe `0.0.0.0` trên `process.env.PORT` và hỗ trợ `/healthz` + `SIGTERM` chuẩn của Render.
+
